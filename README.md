@@ -103,3 +103,13 @@ Run test_concurrent.py to test concurrent data insertion
 ```python
 python test_concurrent.py
 ```
+
+Navigate to http://localhost:8000/docs for the endpoints
+
+```
+/replay
+/replay_non_deterministic
+```
+These endpoints can be used to verify the data integrity.
+
+---
